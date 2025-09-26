@@ -1,0 +1,169 @@
+.navbar-nav .nav-link {
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ff6600;
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0%;
+  background-color: #ff6600;
+  transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar {
+  background-color: #FFF5E1 !important;
+}
+
+
+.about-section {
+  background-color: #f9f9f9;
+}
+
+.about-section .about-content blockquote {
+  font-family: 'Georgia', serif;
+  font-size: 1.75rem;
+  color: #333;
+  border-left: 4px solid #dcae68;
+  padding-left: 1.5rem;
+}
+
+.about-section .social-links a {
+  color: #555;
+  transition: color 0.3s ease;
+}
+
+.about-section .social-links a:hover {
+  color: #dcae68;
+}
+
+.img-fluid.rounded-shadow {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+}
+
+.gallery-item img {
+  display: block;
+  width: 75%;
+  height: 200px;
+  transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.1);
+}
+
+
+.section-heading {
+  text-align: center;
+  font-family: 'Georgia', serif;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #d2691e;
+  position: relative;
+}
+
+.section-heading::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: #f0a500;
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+
+.section-heading {
+  text-align: center;
+  font-family: 'Georgia', serif;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #d2691e;
+}
+
+.section-heading::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #f0a500;
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+.section-heading {
+  text-align: center;
+  font-family: 'Georgia', serif;
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+  color: #aa4b6b;
+}
+
+.section-heading::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  background-color: #f08a5d;
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+.menu-section .card {
+  border: none;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.menu-section .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.menu-section .card-img-top {
+  object-fit: cover;
+  height: 180px;
+}
+
+.price-text {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #d9534f;
+  margin-top: 0.5rem;
+}
+
+.order-form-section {
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+#cakeOrderForm .form-label {
+  font-weight: bold;
+}
+
+#cakeOrderForm button {
+  margin-right: 0.5rem;
+}
